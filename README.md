@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=Manas%20J&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=BCA%20(AI%20%26%20Data%20Science)%20%7C%20Full-Stack%20%26%20AI%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=Manas%20J&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=BCA%20(AI%20%2B%20Data%20Science)%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;BCA+(AI+%26+Data+Science)+%40+ASB+(2025%E2%80%932029);1st+Prize+Winner+%E2%80%94+Smart+India+Hackathon;Building+Ideas+Into+Real-World+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&height=45&lines=Welcome+to+my+GitHub+Profile!;BCA+(AI+%26+Data+Science)+%40+ASB+(2025%E2%80%932029);1st+Prize+%E2%80%94+Smart+India+Hackathon;Building+Ideas+Into+Real-World+Products" alt="Typing SVG" />
 
 <br/>
 
@@ -84,27 +84,27 @@ const manas = {
       <h3>🌐 Manas J — Tech & College Portfolio</h3>
       <p>Personal portfolio showcasing my college journey, hackathon wins, projects, skills, and campus initiatives.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=818CF8" />
-        <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=818CF8" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind" />
       </p>
       <a href="https://manas-college-portfolio.vercel.app">
-        <img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=vercel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" />
       </a>
     </td>
     <td width="50%" valign="top">
       <h3>🌱 CampusCycle — Second-Hand Marketplace</h3>
       <p>Full-stack sustainable campus marketplace built for the Social Responsibility Club with real-time messaging.</p>
       <p>
-        <img src="https://img.shields.io/badge/MERN-0f172a?style=flat-square&logo=mongodb&logoColor=10B981" />
-        <img src="https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/MERN-0f172a?style=flat-square&logo=mongodb&logoColor=10B981" alt="MERN" />
+        <img src="https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=38BDF8" alt="Socket.IO" />
       </p>
       <a href="https://github.com/manasj1750/campus-cycle">
-        <img src="https://img.shields.io/badge/Source_Code-1e293b?style=flat-square&logo=github&logoColor=white" />
+        <img src="https://img.shields.io/badge/Source_Code-1e293b?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
       </a>
       <a href="https://campus-cycle-alpha.vercel.app">
-        <img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
       </a>
     </td>
   </tr>
@@ -113,16 +113,16 @@ const manas = {
       <h3>🏆 Smart India Hackathon — Winner</h3>
       <p><b>1st Prize (College Edition)</b> winning prototype built in a 24-hour sprint, focused on real-world impact, clean UX, and scalable architecture.</p>
       <p>
-        <img src="https://img.shields.io/badge/1st_Prize-F59E0B?style=flat-square&logo=trophy&logoColor=black" />
-        <img src="https://img.shields.io/badge/24h_Sprint-0f172a?style=flat-square" />
+        <img src="https://img.shields.io/badge/1st_Prize-F59E0B?style=flat-square" alt="1st Prize" />
+        <img src="https://img.shields.io/badge/24h_Sprint-0f172a?style=flat-square" alt="24h Sprint" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>💳 Saifu Pay — Money Management App</h3>
       <p>Personal expense and budget tracking application designed for college students to manage daily pocket money and build smart financial habits.</p>
       <p>
-        <img src="https://img.shields.io/badge/FinTech-0f172a?style=flat-square" />
-        <img src="https://img.shields.io/badge/Expense_Tracker-0f172a?style=flat-square" />
+        <img src="https://img.shields.io/badge/FinTech-0f172a?style=flat-square" alt="FinTech" />
+        <img src="https://img.shields.io/badge/Expense_Tracker-0f172a?style=flat-square" alt="Expense Tracker" />
       </p>
     </td>
   </tr>
@@ -134,10 +134,14 @@ const manas = {
 
 <div align="center">
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manasj1750&theme=github_dark" alt="GitHub Profile Details" />
+
+<br/>
+
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=manasj1750&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=c9d1d9&ring_color=38bdf8&rank_icon=github" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manasj1750&theme=github_dark" alt="GitHub Stats" />
   &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manasj1750&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manasj1750&theme=github_dark" alt="Top Languages" />
 </p>
 
 <img src="https://streak-stats.demolab.com/?user=manasj1750&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
