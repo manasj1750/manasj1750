@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manas J — Contribution Graph</title>
+  <title>Manas J — GitHub Analytics</title>
   <style>
     * {
       box-sizing: border-box;
@@ -26,7 +26,7 @@
       width: 100vw;
       height: 100vh;
       padding: 16px 24px 24px;
-      gap: 16px;
+      gap: 14px;
     }
 
     .topbar {
@@ -35,6 +35,15 @@
       justify-content: space-between;
       gap: 12px;
       flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+
+    .tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     .btn {
@@ -46,7 +55,7 @@
       border: 1px solid #30363d;
       background-color: #161b22;
       color: #c9d1d9;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 500;
       text-decoration: none;
       cursor: pointer;
@@ -65,11 +74,27 @@
       color: #38bdf8;
     }
 
-    .title {
-      font-size: 15px;
+    .tab {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #30363d;
+      background-color: #161b22;
       color: #8b949e;
+      font-size: 13px;
       font-weight: 500;
-      text-align: center;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .tab:hover {
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .tab.active {
+      background-color: #0f172a;
+      border-color: #38bdf8;
+      color: #38bdf8;
     }
 
     .graph-wrap {
@@ -82,7 +107,7 @@
       background-color: #0d1117;
       border: 1px solid #21262d;
       border-radius: 12px;
-      padding: 16px;
+      padding: 20px;
     }
 
     .graph-wrap img {
@@ -92,12 +117,16 @@
       display: block;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 720px) {
       .page {
         padding: 12px;
       }
-      .title {
-        display: none;
+      .tabs {
+        order: 3;
+        width: 100%;
+      }
+      .graph-wrap {
+        padding: 10px;
       }
     }
   </style>
@@ -106,20 +135,63 @@
   <main class="page">
     <header class="topbar">
       <a class="btn" href="https://github.com/manasj1750">← Back to Profile</a>
-      <span class="title">Manas J · Live Contribution Graph</span>
+      <nav class="tabs" id="tabs" aria-label="Switch graph view"></nav>
       <button class="btn btn-primary" id="fsBtn" type="button">⛶ Full Screen</button>
     </header>
     <section class="graph-wrap">
-      <img
-        src="https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8"
-        alt="Manas J's Contribution Graph"
-      />
+      <img id="chartImg" alt="GitHub Analytics Graph" />
     </section>
   </main>
 
   <script>
-    const fsBtn = document.getElementById("fsBtn");
+    const VIEWS = {
+      details: {
+        label: "Profile",
+        title: "Manas J — Profile Details",
+        src: "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manasj1750&theme=github_dark"
+      },
+      stats: {
+        label: "Stats",
+        title: "Manas J — GitHub Stats",
+        src: "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manasj1750&theme=github_dark"
+      },
+      langs: {
+        label: "Languages",
+        title: "Manas J — Top Languages",
+        src: "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manasj1750&theme=github_dark"
+      },
+      streak: {
+        label: "Streak",
+        title: "Manas J — GitHub Streak",
+        src: "https://streak-stats.demolab.com/?user=manasj1750&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681"
+      },
+      activity: {
+        label: "Activity",
+        title: "Manas J — Contribution Graph",
+        src: "https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8"
+      }
+    };
 
+    const params = new URLSearchParams(window.location.search);
+    const requested = params.get("view") || "activity";
+    const activeKey = Object.prototype.hasOwnProperty.call(VIEWS, requested) ? requested : "activity";
+    const current = VIEWS[activeKey];
+
+    document.title = current.title;
+    const chartImg = document.getElementById("chartImg");
+    chartImg.src = current.src;
+    chartImg.alt = current.title;
+
+    const tabsEl = document.getElementById("tabs");
+    Object.entries(VIEWS).forEach(([key, view]) => {
+      const a = document.createElement("a");
+      a.className = "tab" + (key === activeKey ? " active" : "");
+      a.href = "?view=" + encodeURIComponent(key);
+      a.textContent = view.label;
+      tabsEl.appendChild(a);
+    });
+
+    const fsBtn = document.getElementById("fsBtn");
     function updateLabel() {
       fsBtn.textContent = document.fullscreenElement ? "✕ Exit Full Screen" : "⛶ Full Screen";
     }
