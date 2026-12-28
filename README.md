@@ -134,21 +134,29 @@ const manas = {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manasj1750&theme=github_dark" alt="GitHub Profile Details" />
+<a href="https://manasj1750.github.io/manasj1750/graph.html?view=details">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manasj1750&theme=github_dark" alt="GitHub Profile Details" />
+</a>
 
 <br/>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manasj1750&theme=github_dark" alt="GitHub Stats" />
+  <a href="https://manasj1750.github.io/manasj1750/graph.html?view=stats">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manasj1750&theme=github_dark" alt="GitHub Stats" />
+  </a>
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manasj1750&theme=github_dark" alt="Top Languages" />
+  <a href="https://manasj1750.github.io/manasj1750/graph.html?view=langs">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manasj1750&theme=github_dark" alt="Top Languages" />
+  </a>
 </p>
 
-<img src="https://streak-stats.demolab.com/?user=manasj1750&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
+<a href="https://manasj1750.github.io/manasj1750/graph.html?view=streak">
+  <img src="https://streak-stats.demolab.com/?user=manasj1750&hide_border=true&background=0d1117&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
+</a>
 
 <br/><br/>
 
-<a href="https://manasj1750.github.io/manasj1750/graph.html">
+<a href="https://manasj1750.github.io/manasj1750/graph.html?view=activity">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8" width="100%" alt="Contribution Activity Graph" />
 </a>
 
