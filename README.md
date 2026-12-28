@@ -8,19 +8,10 @@
 
 <br/>
 
-<!-- Quick Action Badges -->
-<p align="center">
-  <a href="https://manas-college-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/manas-j131/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/manasj1750">
-    <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=manasj1750&color=1e3a8a&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+<!-- Quick Action Buttons -->
+<p align="center"><a href="https://manas-college-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/portfolio.svg" height="40" alt="Live Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/manas-j131/"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/manasj1750"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/github.svg" height="40" alt="GitHub" /></a></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=manasj1750&color=0ea5e9&style=flat&label=Profile+Views" alt="Profile Views" /></p>
 
 </div>
 
@@ -88,9 +79,7 @@ const manas = {
         <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=818CF8" alt="Vite" />
         <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind" />
       </p>
-      <a href="https://manas-college-portfolio.vercel.app">
-        <img src="https://img.shields.io/badge/Live_Site-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" />
-      </a>
+      <a href="https://manas-college-portfolio.vercel.app"><img src="https://img.shields.io/badge/Live_Site-10B981?style=flat&logo=vercel&logoColor=white" alt="Live Site" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌱 CampusCycle — Second-Hand Marketplace</h3>
@@ -100,12 +89,7 @@ const manas = {
         <img src="https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=white" alt="Express" />
         <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=38BDF8" alt="Socket.IO" />
       </p>
-      <a href="https://github.com/manasj1750/campus-cycle">
-        <img src="https://img.shields.io/badge/Source_Code-1e293b?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
-      </a>
-      <a href="https://campus-cycle-alpha.vercel.app">
-        <img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-      </a>
+      <a href="https://github.com/manasj1750/campus-cycle"><img src="https://img.shields.io/badge/Source_Code-1e293b?style=flat&logo=github&logoColor=white" alt="Source Code" /></a>&nbsp;<a href="https://campus-cycle-alpha.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat&logo=vercel&logoColor=white" alt="Live Demo" /></a>
     </td>
   </tr>
   <tr>
@@ -168,15 +152,7 @@ const manas = {
 
 <div align="center">
 
-<a href="https://manas-college-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/manas-j131/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/manasj1750">
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-</a>
+<p align="center"><a href="https://manas-college-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/manas-j131/"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/manasj1750"><img src="https://raw.githubusercontent.com/manasj1750/manasj1750/main/assets/buttons/github.svg" height="40" alt="GitHub" /></a></p>
 
 <br/><br/>
 
