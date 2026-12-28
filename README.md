@@ -148,7 +148,9 @@ const manas = {
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8" width="95%" alt="Contribution Activity Graph" />
+<a href="https://manasj1750.github.io/manasj1750/graph.html">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8" width="100%" alt="Contribution Activity Graph" />
+</a>
 
 </div>
 
