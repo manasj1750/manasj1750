@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manas J — Contribution Graph</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #0d1117;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .page {
+      display: flex;
+      flex-direction: column;
+      width: 100vw;
+      height: 100vh;
+      padding: 16px 24px 24px;
+      gap: 16px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      background-color: #161b22;
+      color: #c9d1d9;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: #1f2937;
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .btn-primary {
+      border-color: #1e3a8a;
+      background-color: #0f172a;
+      color: #38bdf8;
+    }
+
+    .title {
+      font-size: 15px;
+      color: #8b949e;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .graph-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 0;
+      background-color: #0d1117;
+      border: 1px solid #21262d;
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .graph-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 12px;
+      }
+      .title {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="btn" href="https://github.com/manasj1750">← Back to Profile</a>
+      <span class="title">Manas J · Live Contribution Graph</span>
+      <button class="btn btn-primary" id="fsBtn" type="button">⛶ Full Screen</button>
+    </header>
+    <section class="graph-wrap">
+      <img
+        src="https://github-readme-activity-graph.vercel.app/graph?username=manasj1750&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=818cf8&area=true&area_color=1e3a8a&hide_border=true&radius=8"
+        alt="Manas J's Contribution Graph"
+      />
+    </section>
+  </main>
+
+  <script>
+    const fsBtn = document.getElementById("fsBtn");
+
+    function updateLabel() {
+      fsBtn.textContent = document.fullscreenElement ? "✕ Exit Full Screen" : "⛶ Full Screen";
+    }
+
+    fsBtn.addEventListener("click", async () => {
+      try {
+        if (!document.fullscreenElement) {
+          await document.documentElement.requestFullscreen();
+        } else {
+          await document.exitFullscreen();
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    });
+
+    document.addEventListener("fullscreenchange", updateLabel);
+  </script>
+</body>
+</html>
