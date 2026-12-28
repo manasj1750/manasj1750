@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="144" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131c2e"/>
+      <stop offset="100%" stop-color="#0d1321"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="144" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="38.5" rx="11" fill="url(#bg)" stroke="url(#border)" stroke-width="1.25"/>
+  <rect x="1.5" y="1.5" width="141" height="19" rx="10" fill="url(#shine)"/>
+  <!-- LinkedIn mark -->
+  <rect x="18" y="12" width="16" height="16" rx="3.2" fill="#0a66c2"/>
+  <circle cx="22.1" cy="16.4" r="1.25" fill="#ffffff"/>
+  <rect x="21" y="18.6" width="2.2" height="6.4" rx="0.4" fill="#ffffff"/>
+  <path d="M24.9 18.6H27V19.6C27.4 18.9 28.2 18.4 29.2 18.4C30.8 18.4 31.6 19.4 31.6 21.3V25H29.4V21.7C29.4 20.8 29.1 20.3 28.3 20.3C27.5 20.3 27.1 20.8 27.1 21.7V25H24.9V18.6Z" fill="#ffffff"/>
+  <text x="43" y="25" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.1">LinkedIn</text>
+  <path d="M118 24.5L125.5 17M125.5 17H119.5M125.5 17V23" stroke="#7dd3fc" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
